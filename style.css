@@ -14,7 +14,7 @@ body {
 }
 
 body.break {
-  background: linear-gradient(135deg, #55efc4, #00b894);
+  background: linear-gradient(135deg, #74b9ff, #0984e3);
 }
 
 .container {
@@ -117,7 +117,7 @@ svg {
 }
 
 body.break #start-btn {
-  color: #00b894;
+  color: #0984e3;
 }
 
 #reset-btn {
